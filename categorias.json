@@ -1,6 +1,6 @@
 {
   "version": "2026-12-24",
-  "nota": "Porcentajes por categoría: S, A, B, C, D, E, F. Etapa toda en 0 = sin categorías. Cambia la version para que se aplique a todos.",
+  "nota": "Países actualizados: MEXICO, VARIUS PLAN, PERU, COLOMBIA, CHILE, ARGENTINA.",
   "paises": {
     "MEXICO": {
       "T1": [50.09, 46.73, 43.37, 40.01, 35.01, 30.00, 25.00],
